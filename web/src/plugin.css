@@ -16,6 +16,14 @@
   overflow: hidden;
 }
 
+/* In RedLeaf's cozy appearance the shell's glass card is the background.
+   `:scope` is the plugin's CSS boundary in the shell, which mirrors
+   data-cozy, and <html> standalone; a `:root` rule may only set custom
+   properties there. */
+:scope[data-cozy] .storage-root {
+  background: transparent;
+}
+
 .storage-metrics {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
