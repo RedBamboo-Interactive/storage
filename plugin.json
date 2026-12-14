@@ -6,6 +6,7 @@
   "description": "Visualize RedLeaf storage across scratch, Agent workspaces, and application data with guarded cleanup.",
   "icon": "ph-hard-drives",
   "color": "orange",
+  "group": "run",
   "requires": ["entities"],
   "backend": { "assembly": "Leaf.Plugins.Storage" },
   "frontend": {
