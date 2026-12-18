@@ -16,11 +16,11 @@
   overflow: hidden;
 }
 
-/* In RedLeaf's cozy appearance the shell's glass card is the background.
-   `:scope` is the plugin's CSS boundary in the shell, which mirrors
-   data-cozy, and <html> standalone; a `:root` rule may only set custom
-   properties there. */
-:scope[data-cozy] .storage-root {
+/* In every RedLeaf theme but Flat the shell's pane is the background (Cozy's
+   glass, Terminal's ground). `:scope` is the plugin's CSS boundary in the
+   shell, which mirrors data-theme, and <html> standalone; a `:root` rule may
+   only set custom properties there. */
+:scope[data-theme]:not([data-theme="flat"]) .storage-root {
   background: transparent;
 }
 
