@@ -1,0 +1,4 @@
+overrides:
+  # @module-federation/dts-plugin pins ws 8.21 exactly (GHSA-37g9-w4hg-h9qr). Remove this once
+  # @module-federation/vite is at 1.25.4 or later, whose dts-plugin asks for 8.23.1 itself.
+  ws: 8.23.1
